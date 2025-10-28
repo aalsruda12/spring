@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+<th:block th:replace="~{./include/layout :: part1 }"></th:block>
+<!--빨간밑줄 버그라서 어쩔 수 없음-->
+
+
+헤더 or 푸터 or 공통 영역을 인클루드 할 수 있음.
+
+<th:block th:replace="~{./include/layout :: part2 }"></th:block>
+
+<hr>
+<th:block th:replace="~{./include/layout02}"></th:block>
+
+<!--응용하는 방법도 있음-->
+
+</body>
+</html>

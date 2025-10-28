@@ -18,8 +18,34 @@ public class ReqVO {
                 ", pw='" + pw + '\'' +
                 ", name='" + name + '\'' +
                 ", inter=" + inter +
+                ", email='" + email + '\'' +
+                ", agree='" + agree + '\'' +
                 '}';
     }
+
+    private String email;
+    private String agree;
+
+    public String getAgree() {
+        return agree;
+    }
+
+    public void setAgree(String agree) {
+        this.agree = agree;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+
+
+
+
 
     //2. 생성자는 기본생성자, 멤버변수 개수만한 생성자
     public ReqVO(){}
@@ -56,11 +82,14 @@ public class ReqVO {
         this.inter = inter;
     }
 
+
     public ReqVO(String id, String pw, String name, ArrayList<String> inter) {
         this.id = id;
         this.pw = pw;
         this.name = name;
         this.inter = inter;
+        this.email = email;
+        this.agree = agree;
 
     }
 

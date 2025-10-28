@@ -4,7 +4,6 @@ import com.example.basic.chap01.command.ReqVO;
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
-
 import java.util.Arrays;
 
 @Controller//com.example.basic 패키지 아레에 있는 이 어노테이션이 붙어있는 파일들을 자동으로 객체로 생성해줌
